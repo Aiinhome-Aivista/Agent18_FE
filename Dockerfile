@@ -5,7 +5,7 @@ FROM node:20-alpine AS builder
 
 WORKDIR /app
 
-# Install dependencies
+# Install dependencies.
 # COPY package.json package-lock.json ./
 # RUN npm ci
 
