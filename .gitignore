@@ -1,0 +1,60 @@
+
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+.env
+# Build output
+dist/
+build/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+!.env.production.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Cache
+.cache/
+.parcel-cache/
+.vite/
+.turbo/
+
+# Testing
+coverage/
+.nyc_output/
+
+# TypeScript
+*.tsbuildinfo
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Deployment
+.vercel/
+.netlify/
+
+# Misc
+*.local
+```
+
+**Note:**
+- `node_modules/` Git-এ যাবে না।
+- `dist/` ও `build/` Git-এ যাবে না।
+- `.env` Git-এ যাবে না।
+- `.env.example` Git-এ থাকবে।
